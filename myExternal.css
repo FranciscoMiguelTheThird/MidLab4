@@ -1,0 +1,35 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+legend{
+    font-weight: bold;
+}
+form{
+    background-color: #b8dff7;
+    width: 450px;
+    
+}
+
+input, select, textarea {
+  background-color: #e0f7fa; 
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.bottoncontainer{
+    text-align: right;
+    background-color: #b8dff7;
+}
+.bottoncontainer #reset:hover{
+    background-color: #e0f7fa;
+}
+.bottoncontainer #submit:hover{
+    background-color: #e0f7fa;
+}
+
+
+
